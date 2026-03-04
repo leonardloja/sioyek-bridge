@@ -1,0 +1,11 @@
+{
+	"id": "sioyek-bridge",
+	"name": "Sioyek Bridge",
+	"version": "0.0.1",
+	"minAppVersion": "1.0.0",
+	"description": "Open PDFs at a page via obsidian://sioyek links.",
+	"author": "",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": true
+}
